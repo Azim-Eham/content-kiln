@@ -1,0 +1,1143 @@
+{
+  "meta": {
+    "schemaVersion": 5,
+    "demoBanner": "Fictional demo data loaded for Stage 1 evaluation. Replace or clear in Settings."
+  },
+  "activeClientId": "cli_demo_roasters",
+  "clients": [
+    {
+      "id": "cli_demo_roasters",
+      "name": "Northwind Coffee Roasters [Demo]",
+      "archived": false,
+      "isDemo": true,
+      "brandKit": {
+        "industry": "Specialty Coffee",
+        "audience": "Home brewers and independent cafe buyers",
+        "offer": "Monthly single-origin roast subscription",
+        "voice": "Warm, craft-focused, zero jargon",
+        "primaryColor": "#c2410c",
+        "secondaryColor": "#1c1917",
+        "accentColor": "#f59e0b",
+        "fontChoice": "Editorial Serif + Sans",
+        "cta": "Claim your sample roast box",
+        "platforms": [
+          "Instagram",
+          "YouTube Shorts",
+          "LinkedIn"
+        ]
+      },
+      "status": "Active",
+      "packageId": "pkg_growth_example",
+      "intake": {
+        "businessType": "Specialty Coffee",
+        "goals": "",
+        "targetAudience": "Home brewers and independent cafe buyers",
+        "offers": "Monthly single-origin roast subscription",
+        "platformsHandles": "Instagram, YouTube Shorts, LinkedIn",
+        "competitors": "",
+        "brandVoice": "Warm, craft-focused, zero jargon",
+        "existingContentLinks": "",
+        "assetNotes": "",
+        "approvalContact": "",
+        "postingAccessStatus": "Not Started (No Passwords Stored)",
+        "startDate": "",
+        "renewalDate": ""
+      },
+      "onboardingChecklist": [
+        {
+          "id": "ob_mxf8vx7d_yp59a",
+          "key": "brand_assets",
+          "title": "Collect brand assets, logos, and font/color guidelines",
+          "owner": "Account Lead",
+          "dueDate": "",
+          "done": false
+        },
+        {
+          "id": "ob_mxf8vx7d_amlha",
+          "key": "account_access",
+          "title": "Confirm social posting access via official partner invite (no passwords stored)",
+          "owner": "Ops Coordinator",
+          "dueDate": "",
+          "done": false
+        },
+        {
+          "id": "ob_mxf8vx7d_2qm6a",
+          "key": "competitor_research",
+          "title": "Complete initial competitor & outlier research sprint",
+          "owner": "Strategist",
+          "dueDate": "",
+          "done": false
+        },
+        {
+          "id": "ob_mxf8vx7d_d5kx1",
+          "key": "content_pillars",
+          "title": "Align on 3-4 core content pillars and offer angles",
+          "owner": "Strategist",
+          "dueDate": "",
+          "done": false
+        },
+        {
+          "id": "ob_mxf8vx7d_jzmnu",
+          "key": "approval_process",
+          "title": "Confirm client approval contact and turnaround SLA",
+          "owner": "Account Lead",
+          "dueDate": "",
+          "done": false
+        },
+        {
+          "id": "ob_mxf8vx7d_arxd6",
+          "key": "first_calendar",
+          "title": "Build and approve first monthly content calendar",
+          "owner": "Producer",
+          "dueDate": "",
+          "done": false
+        },
+        {
+          "id": "ob_mxf8vx7f_wi4ff",
+          "key": "reporting_cadence",
+          "title": "Set monthly reporting cadence and KPI baseline",
+          "owner": "Account Lead",
+          "dueDate": "",
+          "done": false
+        }
+      ]
+    },
+    {
+      "id": "cli_demo_harbor",
+      "name": "Harborline Home Services [Demo]",
+      "archived": false,
+      "isDemo": true,
+      "brandKit": {
+        "industry": "Residential HVAC & Plumbing",
+        "audience": "Homeowners in coastal neighborhoods",
+        "offer": "Seasonal 24-point home reliability tune-up",
+        "voice": "Calm, practical, transparent pricing",
+        "primaryColor": "#0f766e",
+        "secondaryColor": "#0f172a",
+        "accentColor": "#38bdf8",
+        "fontChoice": "Geometric Sans",
+        "cta": "Schedule your seasonal inspection",
+        "platforms": [
+          "Instagram",
+          "LinkedIn",
+          "TikTok"
+        ]
+      },
+      "status": "Onboarding",
+      "packageId": "pkg_starter_example",
+      "intake": {
+        "businessType": "Residential HVAC & Plumbing",
+        "goals": "",
+        "targetAudience": "Homeowners in coastal neighborhoods",
+        "offers": "Seasonal 24-point home reliability tune-up",
+        "platformsHandles": "Instagram, LinkedIn, TikTok",
+        "competitors": "",
+        "brandVoice": "Calm, practical, transparent pricing",
+        "existingContentLinks": "",
+        "assetNotes": "",
+        "approvalContact": "",
+        "postingAccessStatus": "Not Started (No Passwords Stored)",
+        "startDate": "",
+        "renewalDate": ""
+      },
+      "onboardingChecklist": [
+        {
+          "id": "ob_mxf8vx7f_jv6rn",
+          "key": "brand_assets",
+          "title": "Collect brand assets, logos, and font/color guidelines",
+          "owner": "Account Lead",
+          "dueDate": "",
+          "done": false
+        },
+        {
+          "id": "ob_mxf8vx7f_gbylv",
+          "key": "account_access",
+          "title": "Confirm social posting access via official partner invite (no passwords stored)",
+          "owner": "Ops Coordinator",
+          "dueDate": "",
+          "done": false
+        },
+        {
+          "id": "ob_mxf8vx7f_056p6",
+          "key": "competitor_research",
+          "title": "Complete initial competitor & outlier research sprint",
+          "owner": "Strategist",
+          "dueDate": "",
+          "done": false
+        },
+        {
+          "id": "ob_mxf8vx7f_z1idp",
+          "key": "content_pillars",
+          "title": "Align on 3-4 core content pillars and offer angles",
+          "owner": "Strategist",
+          "dueDate": "",
+          "done": false
+        },
+        {
+          "id": "ob_mxf8vx7f_gf3nq",
+          "key": "approval_process",
+          "title": "Confirm client approval contact and turnaround SLA",
+          "owner": "Account Lead",
+          "dueDate": "",
+          "done": false
+        },
+        {
+          "id": "ob_mxf8vx7f_6jm7x",
+          "key": "first_calendar",
+          "title": "Build and approve first monthly content calendar",
+          "owner": "Producer",
+          "dueDate": "",
+          "done": false
+        },
+        {
+          "id": "ob_mxf8vx7f_ht8mj",
+          "key": "reporting_cadence",
+          "title": "Set monthly reporting cadence and KPI baseline",
+          "owner": "Account Lead",
+          "dueDate": "",
+          "done": false
+        }
+      ]
+    }
+  ],
+  "research": [
+    {
+      "id": "res_demo_1",
+      "clientId": "cli_demo_roasters",
+      "sourceHandle": "@craftbean_lab [Demo]",
+      "platform": "Instagram",
+      "format": "Short-Form Video",
+      "title": "Why your morning pour-over tastes sour (3-second grind fix)",
+      "url": "",
+      "notes": "High save-to-like ratio; tight 35-second demo.",
+      "views": 84200,
+      "likes": 4120,
+      "comments": 195,
+      "shares": 610,
+      "followers": 18500,
+      "outlierScore": 151.4,
+      "engagementRatePct": 7.5,
+      "reachMultiple": 4.55,
+      "hasFollowerBaseline": true,
+      "convertedToItemId": "cnt_demo_1"
+    },
+    {
+      "id": "res_demo_2",
+      "clientId": "cli_demo_roasters",
+      "sourceHandle": "@roast_journal [Demo]",
+      "platform": "LinkedIn",
+      "format": "Carousel",
+      "title": "5 packaging mistakes that kill wholesale cafe reorders",
+      "url": "",
+      "notes": "B2B angle for cafe owners.",
+      "views": 29400,
+      "likes": 890,
+      "comments": 74,
+      "shares": 132,
+      "followers": 9200,
+      "outlierScore": 104.3,
+      "engagementRatePct": 4.9,
+      "reachMultiple": 3.2,
+      "hasFollowerBaseline": true,
+      "convertedToItemId": null
+    }
+  ],
+  "contentItems": [
+    {
+      "id": "cnt_demo_1",
+      "clientId": "cli_demo_roasters",
+      "title": "3-Second Grind Fix for Sour Pour-Over [Demo]",
+      "stage": "Script",
+      "platform": "Instagram",
+      "format": "Short-Form Video",
+      "dueDate": "2026-12-12",
+      "owner": "Agency Producer",
+      "caption": "Fix sour coffee in one click of your burr grinder. Claim your sample roast box.",
+      "script": "[0:00] If your pour-over tastes sharp or sour, stop changing your water temp.\n[0:05] Go two clicks finer on your burr grinder and extend bloom to 45 seconds.",
+      "assetId": "",
+      "assetLink": "",
+      "approvalStatus": "Pending",
+      "comments": [
+        {
+          "id": "cmt_1",
+          "author": "Strategist",
+          "text": "Keep the intro under 3 seconds.",
+          "createdAt": "2026-12-08T10:00:00Z"
+        }
+      ],
+      "revisionsUsed": 0,
+      "productionChecklist": [
+        {
+          "key": "research",
+          "label": "Research",
+          "done": false
+        },
+        {
+          "key": "script",
+          "label": "Script",
+          "done": false
+        },
+        {
+          "key": "design_edit",
+          "label": "Design / Edit",
+          "done": false
+        },
+        {
+          "key": "caption",
+          "label": "Caption",
+          "done": false
+        },
+        {
+          "key": "internal_review",
+          "label": "Internal Review",
+          "done": false
+        },
+        {
+          "key": "client_approval",
+          "label": "Client Approval",
+          "done": false
+        },
+        {
+          "key": "schedule",
+          "label": "Schedule",
+          "done": false
+        },
+        {
+          "key": "publish_manual",
+          "label": "Publish Manually",
+          "done": false
+        },
+        {
+          "key": "report",
+          "label": "Report",
+          "done": false
+        }
+      ]
+    },
+    {
+      "id": "cnt_demo_2",
+      "clientId": "cli_demo_roasters",
+      "title": "Single-Origin Storage Checklist [Demo]",
+      "stage": "Approved",
+      "platform": "LinkedIn",
+      "format": "Carousel",
+      "dueDate": "2026-12-14",
+      "owner": "Design Lead",
+      "caption": "Stop freezing whole-bean bags in clear jars. Here is the 4-slide storage checklist.",
+      "script": "Slide 1: Stop ruining fresh roast\nSlide 2: Avoid light & oxygen\nSlide 3: Rest 7 days\nSlide 4: Claim your sample roast box",
+      "assetId": "",
+      "assetLink": "",
+      "approvalStatus": "Approved",
+      "comments": [],
+      "revisionsUsed": 0,
+      "productionChecklist": [
+        {
+          "key": "research",
+          "label": "Research",
+          "done": false
+        },
+        {
+          "key": "script",
+          "label": "Script",
+          "done": false
+        },
+        {
+          "key": "design_edit",
+          "label": "Design / Edit",
+          "done": false
+        },
+        {
+          "key": "caption",
+          "label": "Caption",
+          "done": false
+        },
+        {
+          "key": "internal_review",
+          "label": "Internal Review",
+          "done": false
+        },
+        {
+          "key": "client_approval",
+          "label": "Client Approval",
+          "done": false
+        },
+        {
+          "key": "schedule",
+          "label": "Schedule",
+          "done": false
+        },
+        {
+          "key": "publish_manual",
+          "label": "Publish Manually",
+          "done": false
+        },
+        {
+          "key": "report",
+          "label": "Report",
+          "done": false
+        }
+      ]
+    },
+    {
+      "id": "cnt_demo_3",
+      "clientId": "cli_demo_roasters",
+      "title": "Winter Roast Tasting Notes [Demo]",
+      "stage": "Scheduled",
+      "platform": "YouTube Shorts",
+      "format": "Short-Form Video",
+      "dueDate": "2026-12-16",
+      "owner": "Agency Producer",
+      "caption": "Cocoa, toasted hazelnut, and clean finish — winter lot is live.",
+      "script": "25-second tasting breakdown.",
+      "assetId": "",
+      "assetLink": "",
+      "approvalStatus": "Approved",
+      "comments": [],
+      "revisionsUsed": 0,
+      "productionChecklist": [
+        {
+          "key": "research",
+          "label": "Research",
+          "done": false
+        },
+        {
+          "key": "script",
+          "label": "Script",
+          "done": false
+        },
+        {
+          "key": "design_edit",
+          "label": "Design / Edit",
+          "done": false
+        },
+        {
+          "key": "caption",
+          "label": "Caption",
+          "done": false
+        },
+        {
+          "key": "internal_review",
+          "label": "Internal Review",
+          "done": false
+        },
+        {
+          "key": "client_approval",
+          "label": "Client Approval",
+          "done": false
+        },
+        {
+          "key": "schedule",
+          "label": "Schedule",
+          "done": false
+        },
+        {
+          "key": "publish_manual",
+          "label": "Publish Manually",
+          "done": false
+        },
+        {
+          "key": "report",
+          "label": "Report",
+          "done": false
+        }
+      ]
+    },
+    {
+      "id": "cnt_demo_4",
+      "clientId": "cli_demo_harbor",
+      "title": "Pre-Freeze Pipe Check in 60 Seconds [Demo]",
+      "stage": "Review",
+      "platform": "Instagram",
+      "format": "Short-Form Video",
+      "dueDate": "2026-12-15",
+      "owner": "Agency Producer",
+      "caption": "Three valves every homeowner should locate before the first cold snap.",
+      "script": "Walkthrough of main shutoff, outdoor spigot, and crawlspace check.",
+      "assetId": "",
+      "assetLink": "",
+      "approvalStatus": "Pending",
+      "comments": [],
+      "revisionsUsed": 0,
+      "productionChecklist": [
+        {
+          "key": "research",
+          "label": "Research",
+          "done": false
+        },
+        {
+          "key": "script",
+          "label": "Script",
+          "done": false
+        },
+        {
+          "key": "design_edit",
+          "label": "Design / Edit",
+          "done": false
+        },
+        {
+          "key": "caption",
+          "label": "Caption",
+          "done": false
+        },
+        {
+          "key": "internal_review",
+          "label": "Internal Review",
+          "done": false
+        },
+        {
+          "key": "client_approval",
+          "label": "Client Approval",
+          "done": false
+        },
+        {
+          "key": "schedule",
+          "label": "Schedule",
+          "done": false
+        },
+        {
+          "key": "publish_manual",
+          "label": "Publish Manually",
+          "done": false
+        },
+        {
+          "key": "report",
+          "label": "Report",
+          "done": false
+        }
+      ]
+    }
+  ],
+  "media": [],
+  "analytics": [
+    {
+      "id": "ana_demo_1",
+      "clientId": "cli_demo_roasters",
+      "contentId": "cnt_demo_3",
+      "title": "Burr vs Blade Grinder Blind Test [Demo]",
+      "platform": "Instagram",
+      "format": "Short-Form Video",
+      "date": "2026-12-01",
+      "views": 14200,
+      "likes": 640,
+      "comments": 38,
+      "shares": 92,
+      "saves": 210,
+      "clicks": 44
+    },
+    {
+      "id": "ana_demo_2",
+      "clientId": "cli_demo_roasters",
+      "contentId": "",
+      "title": "Wholesale Cafe Margin Breakdown [Demo]",
+      "platform": "LinkedIn",
+      "format": "Carousel",
+      "date": "2026-12-04",
+      "views": 8900,
+      "likes": 310,
+      "comments": 29,
+      "shares": 54,
+      "saves": 118,
+      "clicks": 67
+    },
+    {
+      "id": "ana_demo_3",
+      "clientId": "cli_demo_roasters",
+      "contentId": "",
+      "title": "60-Second AeroPress Travel Recipe [Demo]",
+      "platform": "YouTube Shorts",
+      "format": "Short-Form Video",
+      "date": "2026-12-06",
+      "views": 19600,
+      "likes": 880,
+      "comments": 42,
+      "shares": 115,
+      "saves": 290,
+      "clicks": 52
+    }
+  ],
+  "leads": [],
+  "packages": [
+    {
+      "id": "pkg_starter_example",
+      "name": "Starter Cadence [Example Template]",
+      "archived": false,
+      "isExample": true,
+      "deliverables": {
+        "shortVideos": 4,
+        "carousels": 2,
+        "thumbnails": 2,
+        "scripts": 4,
+        "captions": 6,
+        "staticPosts": 2
+      },
+      "platforms": [
+        "Instagram",
+        "LinkedIn"
+      ],
+      "revisionRounds": 2,
+      "turnaroundDays": 5,
+      "reportingCadence": "Monthly",
+      "notes": "Editable example template. Set your own pricing and counts.",
+      "price": "",
+      "currency": ""
+    },
+    {
+      "id": "pkg_growth_example",
+      "name": "Growth Engine [Example Template]",
+      "archived": false,
+      "isExample": true,
+      "deliverables": {
+        "shortVideos": 8,
+        "carousels": 4,
+        "thumbnails": 4,
+        "scripts": 8,
+        "captions": 12,
+        "staticPosts": 4
+      },
+      "platforms": [
+        "Instagram",
+        "LinkedIn",
+        "YouTube Shorts"
+      ],
+      "revisionRounds": 2,
+      "turnaroundDays": 3,
+      "reportingCadence": "Bi-weekly + Monthly",
+      "notes": "Editable example template for multi-channel weekly cadence.",
+      "price": "",
+      "currency": ""
+    },
+    {
+      "id": "pkg_scale_example",
+      "name": "Full Studio Retainer [Example Template]",
+      "archived": false,
+      "isExample": true,
+      "deliverables": {
+        "shortVideos": 16,
+        "carousels": 8,
+        "thumbnails": 8,
+        "scripts": 16,
+        "captions": 24,
+        "staticPosts": 8
+      },
+      "platforms": [
+        "Instagram",
+        "LinkedIn",
+        "YouTube Shorts",
+        "TikTok"
+      ],
+      "revisionRounds": 3,
+      "turnaroundDays": 2,
+      "reportingCadence": "Weekly Pulse + Monthly",
+      "notes": "Editable example template for high-volume agency production.",
+      "price": "",
+      "currency": ""
+    }
+  ],
+  "intakes": [
+    {
+      "id": "int_demo_1",
+      "clientId": "cli_demo_roasters",
+      "title": "Founder Roastery Walkthrough Q&A [Demo]",
+      "sourceType": "Long-Form Video",
+      "mediaId": "",
+      "sourceUrl": "",
+      "transcript": "When people brew single-origin coffee at home, the first mistake is using boiling water right off the kettle.\n\nThe second mistake is buying pre-ground bags two weeks before brewing instead of grinding fresh.",
+      "platforms": [
+        "Instagram",
+        "YouTube Shorts"
+      ],
+      "priority": "High",
+      "dueDate": "2026-12-18",
+      "status": "Briefed"
+    }
+  ],
+  "briefs": [
+    {
+      "id": "brf_demo_1",
+      "intakeId": "int_demo_1",
+      "clientId": "cli_demo_roasters",
+      "title": "Stop Using Boiling Water on Single-Origin [Demo]",
+      "startTime": "00:00",
+      "endTime": "00:38",
+      "hook": "The first mistake is using boiling water right off the kettle.",
+      "angle": "Brewing Mistake Fix",
+      "platform": "Instagram",
+      "format": "Short-Form Video",
+      "scriptExcerpt": "Let your kettle rest 45 seconds off the boil so delicate aromatics stay intact.",
+      "onScreenText": "WAIT 45 SECONDS",
+      "caption": "One kettle tweak for cleaner pour-over.",
+      "cta": "Claim your sample roast box",
+      "brollNotes": "Close-up kettle pour + thermometer shot.",
+      "thumbnailText": "TOO HOT?",
+      "editorNotes": "Keep under 40s.",
+      "dueDate": "2026-12-19",
+      "status": "Ready",
+      "convertedToItemId": null
+    }
+  ],
+  "prospects": [
+    {
+      "id": "pros_demo_1",
+      "business": "Cedar & Salt Bakery [Demo]",
+      "niche": "Artisan Bakery & Cafe",
+      "location": "Portland, OR",
+      "links": "https://example.test/cedar-salt",
+      "observations": "Strong photography but posts irregularly without short-form video hooks.",
+      "competitors": "@local_crumb, @hearth_bakes",
+      "offer": "Weekend pastry pre-order boxes",
+      "audience": "Neighborhood regulars and weekend brunch crowd",
+      "goal": "Sell out weekend pre-order boxes consistently",
+      "status": "Sample Pack Ready",
+      "convertedClientId": null,
+      "samplePack": {
+        "generatedAt": "2026-12-08T22:02:26.166Z",
+        "mode": "local-template",
+        "hooks": [
+          "3 bottlenecks costing Neighborhood regulars and weekend brunch crowd time before they book Weekend pastry pre-order boxes.",
+          "What Cedar & Salt Bakery [Demo] does differently in Artisan Bakery & Cafe to deliver Sell out weekend pre-order boxes consistently.",
+          "Stop guessing Artisan Bakery & Cafe decisions—use this 60-second checklist.",
+          "The hidden mistake most Neighborhood regulars and weekend brunch crowd make when comparing providers.",
+          "Behind the scenes at Cedar & Salt Bakery [Demo]: how we handle Weekend pastry pre-order boxes from day one."
+        ],
+        "scripts": [
+          "[Script 1 — Problem/Fix]\nHOOK: 3 bottlenecks costing Neighborhood regulars and weekend brunch crowd time.\nBODY: Walk through one real client question from Cedar & Salt Bakery [Demo] and show the exact 3-step fix.\nCTA: Reply or book Weekend pastry pre-order boxes.",
+          "[Script 2 — Myth Buster]\nHOOK: Most Artisan Bakery & Cafe advice skips the part that actually matters.\nBODY: Contrast common guesswork against Cedar & Salt Bakery [Demo]'s practical process.\nCTA: Save this checklist for your next project.",
+          "[Script 3 — Behind the Scenes]\nHOOK: Here is what happens in the first 48 hours of Weekend pastry pre-order boxes.\nBODY: Show 3 concrete checkpoints so Neighborhood regulars and weekend brunch crowd know what to expect.\nCTA: Message us to check availability."
+        ],
+        "carouselOutline": [
+          "Slide 1: Artisan Bakery & Cafe Playbook for Neighborhood regulars and weekend brunch crowd",
+          "Slide 2: Where most teams stall (Strong photography but posts irregularly without short-form video hooks.)",
+          "Slide 3: Step 1 — Clarify Weekend pastry pre-order boxes",
+          "Slide 4: Step 2 — Weekly repeatable production",
+          "Slide 5: Next step with Cedar & Salt Bakery [Demo]"
+        ],
+        "thumbnailConcepts": [
+          {
+            "title": "STOP GUESSING",
+            "subtitle": "Artisan Bakery & Cafe Checklist"
+          },
+          {
+            "title": "3-STEP FIX",
+            "subtitle": "Weekend pastry pre-order boxes"
+          },
+          {
+            "title": "48-HOUR PLAN",
+            "subtitle": "Cedar & Salt Bakery [Demo]"
+          }
+        ],
+        "miniCalendar": [
+          {
+            "day": "Day 1 (Mon)",
+            "format": "Short-Form Video",
+            "topic": "Problem/Fix Hook #1 for Neighborhood regulars and weekend brunch crowd"
+          },
+          {
+            "day": "Day 2 (Tue)",
+            "format": "Carousel",
+            "topic": "Artisan Bakery & Cafe 5-Slide Playbook"
+          },
+          {
+            "day": "Day 3 (Wed)",
+            "format": "Static Post",
+            "topic": "Offer breakdown: Weekend pastry pre-order boxes"
+          },
+          {
+            "day": "Day 4 (Thu)",
+            "format": "Short-Form Video",
+            "topic": "Myth Buster Script #2"
+          },
+          {
+            "day": "Day 5 (Fri)",
+            "format": "Text Thread",
+            "topic": "3 common buyer questions answered"
+          },
+          {
+            "day": "Day 6 (Sat)",
+            "format": "Short-Form Video",
+            "topic": "Behind-the-scenes process clip"
+          },
+          {
+            "day": "Day 7 (Sun)",
+            "format": "Static Post",
+            "topic": "Weekly recap + clear CTA"
+          }
+        ],
+        "outreachDraft": "Hi Cedar & Salt Bakery [Demo] team — I put together a quick 7-day sample content pack tailored to Artisan Bakery & Cafe (Weekend pastry pre-order boxes) based on what we noticed on your channels (Strong photography but posts irregularly without short-form video hooks.). Happy to send the PDF/outline over if useful—no strings attached."
+      }
+    }
+  ],
+  "proposals": [],
+  "users": [],
+  "sessions": [],
+  "invites": [],
+  "passwordResets": [],
+  "auditLog": [],
+  "retention": {
+    "auditLogDays": 90,
+    "leadsDays": 180
+  },
+  "integrations": [
+    {
+      "id": "gemini",
+      "name": "Gemini API / Google AI Studio",
+      "purpose": "Optional BYOK AI drafting for hooks, scripts, captions, and transcript-to-brief proposals.",
+      "priority": 1,
+      "status": "Not started",
+      "readinessChecklist": [
+        {
+          "key": "account",
+          "label": "Sign in to Google AI Studio and create project",
+          "done": false
+        },
+        {
+          "key": "limits",
+          "label": "Verify free-tier model limits & billing rules in AI Studio",
+          "done": false
+        },
+        {
+          "key": "env",
+          "label": "Set GEMINI_API_KEY in server environment (never in UI/JSON)",
+          "done": false
+        }
+      ],
+      "blockersNotes": "",
+      "lastChecked": "",
+      "requiredEnvVars": [
+        "GEMINI_API_KEY",
+        "GEMINI_MODEL"
+      ],
+      "guidePath": "/docs/integrations/01-gemini-api.md",
+      "officialUrl": "https://ai.google.dev/gemini-api/docs/billing?authuser=3",
+      "manualFallback": "Deterministic local Brand-Kit templates in Create Studio and Intake."
+    },
+    {
+      "id": "youtube",
+      "name": "YouTube Data API v3 (Read-Only)",
+      "purpose": "Sync owned-channel video metadata and analytics into ContentKiln reports.",
+      "priority": 2,
+      "status": "Not started",
+      "readinessChecklist": [
+        {
+          "key": "project",
+          "label": "Enable YouTube Data API v3 in Google Cloud Console",
+          "done": false
+        },
+        {
+          "key": "consent",
+          "label": "Configure OAuth Consent Screen & youtube.readonly scope",
+          "done": false
+        },
+        {
+          "key": "https",
+          "label": "Deploy HTTPS domain + Privacy/Terms for Production verification",
+          "done": false
+        }
+      ],
+      "blockersNotes": "",
+      "lastChecked": "",
+      "requiredEnvVars": [
+        "YOUTUBE_CLIENT_ID",
+        "YOUTUBE_CLIENT_SECRET",
+        "YOUTUBE_REDIRECT_URI"
+      ],
+      "guidePath": "/docs/integrations/02-youtube-data-api.md",
+      "officialUrl": "https://developers.google.com/youtube/data/guides/authentication",
+      "manualFallback": "Manual metric entry and CSV import in Analytics."
+    },
+    {
+      "id": "meta",
+      "name": "Meta Instagram & Facebook",
+      "purpose": "Unified Login connection for Instagram Professional & Facebook Page publishing/insights.",
+      "priority": 3,
+      "status": "Not started",
+      "readinessChecklist": [
+        {
+          "key": "app",
+          "label": "Create Meta App with Instagram API with Unified Login",
+          "done": false
+        },
+        {
+          "key": "https",
+          "label": "Configure HTTPS Privacy Policy, Terms & Data Deletion callback",
+          "done": false
+        },
+        {
+          "key": "review",
+          "label": "Pass Meta Business Verification & App Review",
+          "done": false
+        }
+      ],
+      "blockersNotes": "Requires deployed HTTPS domain and Meta App Review.",
+      "lastChecked": "",
+      "requiredEnvVars": [
+        "META_APP_ID",
+        "META_APP_SECRET",
+        "META_REDIRECT_URI"
+      ],
+      "guidePath": "/docs/integrations/03-meta-instagram-facebook.md",
+      "officialUrl": "https://developers.facebook.com/docs/instagram-platform/",
+      "manualFallback": "Export schedule CSV/ICS & PNGs; publish manually and mark Published."
+    },
+    {
+      "id": "tiktok",
+      "name": "TikTok Content Posting API",
+      "purpose": "Send approved short-form videos as drafts (video.upload) or direct posts (video.publish).",
+      "priority": 4,
+      "status": "Not started",
+      "readinessChecklist": [
+        {
+          "key": "app",
+          "label": "Register TikTok Developer app & Login Kit / Content Posting",
+          "done": false
+        },
+        {
+          "key": "ux",
+          "label": "Implement creator-info, privacy selector, disclosure & consent UX",
+          "done": false
+        },
+        {
+          "key": "audit",
+          "label": "Pass TikTok compliance audit for public posting",
+          "done": false
+        }
+      ],
+      "blockersNotes": "Unaudited apps restricted to SELF_ONLY private posting.",
+      "lastChecked": "",
+      "requiredEnvVars": [
+        "TIKTOK_CLIENT_KEY",
+        "TIKTOK_CLIENT_SECRET",
+        "TIKTOK_REDIRECT_URI"
+      ],
+      "guidePath": "/docs/integrations/04-tiktok-content-posting.md",
+      "officialUrl": "https://developers.tiktok.com/docs/en/content-sharing-guidelines",
+      "manualFallback": "Download video from Media Library and upload manually in TikTok Studio."
+    },
+    {
+      "id": "linkedin",
+      "name": "LinkedIn Community Management API",
+      "purpose": "Publish and track client LinkedIn Company Page posts and carousels.",
+      "priority": 5,
+      "status": "Not started",
+      "readinessChecklist": [
+        {
+          "key": "app",
+          "label": "Create LinkedIn App linked to verified Company Page",
+          "done": false
+        },
+        {
+          "key": "dev",
+          "label": "Request Community Management API (Development tier)",
+          "done": false
+        },
+        {
+          "key": "std",
+          "label": "Submit use-case & screencast for Standard tier review",
+          "done": false
+        }
+      ],
+      "blockersNotes": "Vetted product; Standard tier requires Company Page & review.",
+      "lastChecked": "",
+      "requiredEnvVars": [
+        "LINKEDIN_CLIENT_ID",
+        "LINKEDIN_CLIENT_SECRET",
+        "LINKEDIN_REDIRECT_URI"
+      ],
+      "guidePath": "/docs/integrations/05-linkedin-community-management.md",
+      "officialUrl": "https://learn.microsoft.com/en-us/linkedin/marketing/community-management/community-management-overview?view=li-lms-2026-11",
+      "manualFallback": "Export carousel PNGs & captions; post manually on LinkedIn."
+    },
+    {
+      "id": "x",
+      "name": "X API",
+      "purpose": "Publish threads/posts via OAuth 2.0 user context (only if client funds prepaid credits).",
+      "priority": 6,
+      "status": "Not started",
+      "readinessChecklist": [
+        {
+          "key": "pricing",
+          "label": "Verify pay-per-use credit pricing in X Developer Console",
+          "done": false
+        },
+        {
+          "key": "oauth",
+          "label": "Configure OAuth 2.0 PKCE user-context callback",
+          "done": false
+        }
+      ],
+      "blockersNotes": "Pay-per-use prepaid credits; no assumed free posting tier.",
+      "lastChecked": "",
+      "requiredEnvVars": [
+        "X_CLIENT_ID",
+        "X_CLIENT_SECRET",
+        "X_REDIRECT_URI"
+      ],
+      "guidePath": "/docs/integrations/06-x-api.md",
+      "officialUrl": "https://developer.x.com/",
+      "manualFallback": "Copy-paste drafted threads manually into X."
+    },
+    {
+      "id": "payoneer",
+      "name": "Payoneer (Manual Client Payments)",
+      "purpose": "Receive USD client retainer payments manually; do not assume API access.",
+      "priority": 7,
+      "status": "Not started",
+      "readinessChecklist": [
+        {
+          "key": "usd",
+          "label": "Verify USD receiving-account eligibility in Payoneer account",
+          "done": false
+        },
+        {
+          "key": "withdraw",
+          "label": "Verify local bank / bKash withdrawal options and fees",
+          "done": false
+        }
+      ],
+      "blockersNotes": "Never record Payoneer account numbers or credentials in ContentKiln.",
+      "lastChecked": "",
+      "requiredEnvVars": [],
+      "guidePath": "/docs/integrations/07-payoneer-manual-payments.md",
+      "officialUrl": "https://www.payoneer.com/resources/business/weve-partnered-with-bkash-to-streamline-bangladeshi-cross-border-payments/",
+      "manualFallback": "Send manual Payoneer payment requests outside ContentKiln."
+    },
+    {
+      "id": "postgres",
+      "name": "PostgreSQL Database",
+      "purpose": "Replace local JsonStore for multi-user concurrency and ACID persistence in Stage 4+.",
+      "priority": 8,
+      "status": "Not started",
+      "readinessChecklist": [
+        {
+          "key": "prov",
+          "label": "Provision managed PostgreSQL instance",
+          "done": false
+        },
+        {
+          "key": "adapter",
+          "label": "Implement StorageRepository Postgres adapter",
+          "done": false
+        }
+      ],
+      "blockersNotes": "",
+      "lastChecked": "",
+      "requiredEnvVars": [
+        "DATABASE_URL"
+      ],
+      "guidePath": "/docs/integrations/08-future-production-services.md",
+      "officialUrl": "",
+      "manualFallback": "Local JsonStore with atomic writes and store.lkg.json."
+    },
+    {
+      "id": "object_storage",
+      "name": "Object Storage (S3 / GCS / R2)",
+      "purpose": "Durable cloud media storage with signed URLs instead of local data/uploads/.",
+      "priority": 9,
+      "status": "Not started",
+      "readinessChecklist": [
+        {
+          "key": "bucket",
+          "label": "Create private bucket with CORS & IAM credentials",
+          "done": false
+        },
+        {
+          "key": "adapter",
+          "label": "Wire signed upload/download adapter in src/store.js",
+          "done": false
+        }
+      ],
+      "blockersNotes": "",
+      "lastChecked": "",
+      "requiredEnvVars": [
+        "OBJECT_STORAGE_BUCKET",
+        "OBJECT_STORAGE_REGION",
+        "OBJECT_STORAGE_ACCESS_KEY",
+        "OBJECT_STORAGE_SECRET_KEY"
+      ],
+      "guidePath": "/docs/integrations/08-future-production-services.md",
+      "officialUrl": "",
+      "manualFallback": "Local data/uploads/ directory with magic-byte validation."
+    },
+    {
+      "id": "email",
+      "name": "Transactional Email (SMTP)",
+      "purpose": "Automated delivery of invite and password-reset links.",
+      "priority": 10,
+      "status": "Not started",
+      "readinessChecklist": [
+        {
+          "key": "dns",
+          "label": "Verify sending domain (SPF/DKIM/DMARC)",
+          "done": false
+        },
+        {
+          "key": "smtp",
+          "label": "Set SMTP_HOST, SMTP_USER, SMTP_PASS in runtime env",
+          "done": false
+        }
+      ],
+      "blockersNotes": "",
+      "lastChecked": "",
+      "requiredEnvVars": [
+        "SMTP_HOST",
+        "SMTP_PORT",
+        "SMTP_USER",
+        "SMTP_PASS",
+        "SMTP_FROM"
+      ],
+      "guidePath": "/docs/integrations/08-future-production-services.md",
+      "officialUrl": "",
+      "manualFallback": "Copy one-time invite & reset URLs shown once in Users & Security."
+    }
+  ],
+  "clientConnections": [],
+  "salesDemo": {
+    "checklist": [
+      {
+        "key": "reset_demo",
+        "label": "Confirm [Demo] business workspace is clean",
+        "targetView": "settings",
+        "done": false
+      },
+      {
+        "key": "landing_hook",
+        "label": "Open Landing Page & frame done-for-you service",
+        "targetView": "landing",
+        "done": false
+      },
+      {
+        "key": "research_outlier",
+        "label": "Show Research Lab outlier scoring & Convert to Idea",
+        "targetView": "research",
+        "done": false
+      },
+      {
+        "key": "create_studio",
+        "label": "Show Create Studio Brand-Kit templates, Carousel & Thumbnail",
+        "targetView": "studio",
+        "done": false
+      },
+      {
+        "key": "pipeline_review",
+        "label": "Show Pipeline Kanban & Client Review approval flow",
+        "targetView": "review",
+        "done": false
+      },
+      {
+        "key": "integration_notes",
+        "label": "Clarify manual Stage 1-3 vs future Integration Center",
+        "targetView": "integrations",
+        "done": false
+      }
+    ],
+    "offerDraft": {
+      "packageName": "",
+      "deliverables": "",
+      "price": "",
+      "currency": "",
+      "deposit": "",
+      "timeline": "",
+      "revisionLimit": ""
+    },
+    "notes": ""
+  }
+}

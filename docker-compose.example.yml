@@ -1,0 +1,20 @@
+# Deployment-prep Compose example (do NOT run or deploy in Stage 3)
+services:
+  contentkiln:
+    build: .
+    ports:
+      - "127.0.0.1:4173:4173"
+    environment:
+      NODE_ENV: production
+      PORT: 4173
+      HOST: 0.0.0.0
+      APP_BASE_URL: https://studio.example.com
+      SESSION_SECRET: ${SESSION_SECRET}
+      COOKIE_SECURE: "true"
+      TRUST_PROXY: "true"
+      DATA_DIR: /data
+    volumes:
+      - contentkiln_data:/data
+    restart: unless-stopped
+volumes:
+  contentkiln_data:

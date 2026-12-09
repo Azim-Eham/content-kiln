@@ -1,0 +1,14 @@
+{
+  "name": "contentkiln-studio",
+  "version": "0.1.0",
+  "private": true,
+  "description": "ContentKiln Studio Stage 1 — Local-first done-for-you content agency operating system",
+  "type": "module",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test test/*.test.js"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}

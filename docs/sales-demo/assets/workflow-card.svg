@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360" role="img" aria-label="ContentKiln Studio workflow diagram">
+  <rect width="640" height="360" rx="12" fill="#0f172a"/>
+  <rect x="0" y="0" width="640" height="10" fill="#c2410c"/>
+  <text x="32" y="48" font-family="Georgia, serif" font-size="22" font-weight="700" fill="#ffffff">ContentKiln Studio — Weekly Agency Workflow</text>
+  <text x="32" y="72" font-family="system-ui, sans-serif" font-size="12" fill="#94a3b8">Local-first done-for-you production system (Working brand — domain/trademark not verified)</text>
+  <g font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#ffffff">
+    <rect x="32" y="108" width="130" height="84" rx="8" fill="#1e293b" stroke="#c2410c" stroke-width="2"/>
+    <text x="46" y="138">1. Research</text>
+    <text x="46" y="160" font-size="11" font-weight="400" fill="#cbd5e1">Outlier hooks &amp;</text>
+    <text x="46" y="176" font-size="11" font-weight="400" fill="#cbd5e1">brand intake</text>
+
+    <rect x="180" y="108" width="130" height="84" rx="8" fill="#1e293b" stroke="#334155"/>
+    <text x="194" y="138">2. Create</text>
+    <text x="194" y="160" font-size="11" font-weight="400" fill="#cbd5e1">Scripts, carousels,</text>
+    <text x="194" y="176" font-size="11" font-weight="400" fill="#cbd5e1">1280x720 thumbs</text>
+
+    <rect x="328" y="108" width="130" height="84" rx="8" fill="#1e293b" stroke="#334155"/>
+    <text x="342" y="138">3. Review</text>
+    <text x="342" y="160" font-size="11" font-weight="400" fill="#cbd5e1">Kanban stages &amp;</text>
+    <text x="342" y="176" font-size="11" font-weight="400" fill="#cbd5e1">client sign-off</text>
+
+    <rect x="476" y="108" width="130" height="84" rx="8" fill="#1e293b" stroke="#0f766e" stroke-width="2"/>
+    <text x="490" y="138">4. Report</text>
+    <text x="490" y="160" font-size="11" font-weight="400" fill="#cbd5e1">Schedule CSV/ICS</text>
+    <text x="490" y="176" font-size="11" font-weight="400" fill="#cbd5e1">&amp; monthly recap</text>
+  </g>
+  <rect x="32" y="226" width="574" height="92" rx="8" fill="#1e293b"/>
+  <text x="48" y="256" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#f59e0b">Built for Human-Reviewed Agency Delivery</text>
+  <text x="48" y="280" font-family="system-ui, sans-serif" font-size="12" fill="#e2e8f0">Clients approve every deliverable before anything is scheduled or published manually.</text>
+  <text x="48" y="300" font-family="system-ui, sans-serif" font-size="12" fill="#94a3b8">No invented metrics, no hidden passwords, and full JSON/Markdown export.</text>
+</svg>
